@@ -86,6 +86,10 @@ hl.env("XCURSOR_SIZE", 24)
 
 hl.env("HYPRCURSOR_SIZE", 24)
 
+hl.env("EDITOR", "nvim")
+
+hl.env("VISUAL", "nvim")
+
 --##################
 
 --## PERMISSIONS ###
