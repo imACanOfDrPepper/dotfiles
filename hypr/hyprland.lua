@@ -37,17 +37,17 @@
 -- See https://wiki.hypr.land/Configuring/Monitors/
 
 hl.monitor({
-    output = "DP-3",
-    mode = "2560x1440@180",
-    position = "0x0",
-    scale = 1
+	output = "DP-3",
+	mode = "2560x1440@180",
+	position = "0x0",
+	scale = 1,
 })
 
 hl.monitor({
-  output = "eDP-1",
-  mode = "1920x1080@60",
-  position = "0x0",
-  scale = 1.33,
+	output = "eDP-1",
+	mode = "1920x1080@60",
+	position = "0x0",
+	scale = 1.33,
 })
 
 --##################
@@ -62,9 +62,7 @@ hl.monitor({
 
 local terminal = "kitty"
 
-local fileManager = "dolphin"
-
-local menu = "wofi"
+local fileManager = "yazi"
 
 --################
 
@@ -75,9 +73,6 @@ local menu = "wofi"
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 
 -- Or execute your favorite apps at launch like this:
-
-
-
 
 --############################
 
@@ -126,74 +121,74 @@ hl.env("HYPRCURSOR_SIZE", 24)
 -- https://wiki.hypr.land/Configuring/Variables/#general
 
 hl.config({
-    general = {
-        gaps_in = 5,
-        gaps_out = 20,
-        border_size = 2,
-        resize_on_border = false,
-        allow_tearing = false,
-        layout = "dwindle",
-        col = {
-            active_border = { colors = { "rgba(ff00c1cc)", "rgba(9600ffcc)", "rgba(4900ffcc)" }, angle = 45 },
-            inactive_border = "rgba(59595999)",
-        },
-    },
+	general = {
+		gaps_in = 5,
+		gaps_out = 20,
+		border_size = 2,
+		resize_on_border = false,
+		allow_tearing = false,
+		layout = "dwindle",
+		col = {
+			active_border = { colors = { "rgba(ff00c1cc)", "rgba(9600ffcc)", "rgba(4900ffcc)" }, angle = 45 },
+			inactive_border = "rgba(59595999)",
+		},
+	},
 })
 
 -- https://wiki.hypr.land/Configuring/Variables/#decoration
 
 hl.config({
-    decoration = {
-        rounding = 10,
-        rounding_power = 2,
-        -- Change transparency of focused and unfocused windows
-        active_opacity = 1.0,
-        inactive_opacity = 0.8,
-        shadow = {
-            enabled = true,
-            range = 4,
-            render_power = 3,
-            color = "rgba(1a1a1aee)",
-        },
-        -- https://wiki.hypr.land/Configuring/Variables/#blur
-        blur = {
-            enabled = true,
-            size = 10,
-            passes = 3,
-            vibrancy = 0.1696,
-        },
-    },
+	decoration = {
+		rounding = 10,
+		rounding_power = 2,
+		-- Change transparency of focused and unfocused windows
+		active_opacity = 1.0,
+		inactive_opacity = 0.8,
+		shadow = {
+			enabled = true,
+			range = 4,
+			render_power = 3,
+			color = "rgba(1a1a1aee)",
+		},
+		-- https://wiki.hypr.land/Configuring/Variables/#blur
+		blur = {
+			enabled = true,
+			size = 10,
+			passes = 3,
+			vibrancy = 0.1696,
+		},
+	},
 })
 
 -- https://wiki.hypr.land/Configuring/Variables/#animations
 
 hl.config({
-    animations = {
-        enabled = true,
-        -- Default curves, see https://wiki.hypr.land/Configuring/Animations/#curves
-        --        NAME,           X0,   Y0,   X1,   Y1
-        -- Default animations, see https://wiki.hypr.land/Configuring/Animations/
-        --           NAME,          ONOFF, SPEED, CURVE,        [STYLE]
-    },
+	animations = {
+		enabled = true,
+		-- Default curves, see https://wiki.hypr.land/Configuring/Animations/#curves
+		--        NAME,           X0,   Y0,   X1,   Y1
+		-- Default animations, see https://wiki.hypr.land/Configuring/Animations/
+		--           NAME,          ONOFF, SPEED, CURVE,        [STYLE]
+	},
 })
 
 -- See https://wiki.hypr.land/Configuring/Master-Layout/ for more
 
 hl.config({
-    master = {
-        new_status = "master",
-    },
+	master = {
+		new_status = "master",
+	},
 })
 
 -- https://wiki.hypr.land/Configuring/Variables/#misc
 
 hl.config({
-    misc = {
-        force_default_wallpaper = 1,
-        -- Set to 0 or 1 to disable the anime mascot wallpapers
-        disable_hyprland_logo = true,
-        -- If true disables the random hyprland logo / anime girl background. :(
-    },
+	misc = {
+		force_default_wallpaper = 1,
+		-- Set to 0 or 1 to disable the anime mascot wallpapers
+		disable_hyprland_logo = true,
+		-- If true disables the random hyprland logo / anime girl background. :(
+	},
 })
 
 --############
@@ -205,16 +200,16 @@ hl.config({
 -- https://wiki.hypr.land/Configuring/Variables/#input
 
 hl.config({
-    input = {
-        kb_layout = "pl",
-        follow_mouse = 1,
-        sensitivity = 0,
-        kb_options = "caps:hyper",
-        -- -1.0 - 1.0, 0 means no modification.
-        touchpad = {
-            natural_scroll = true,
-        },
-    },
+	input = {
+		kb_layout = "pl",
+		follow_mouse = 1,
+		sensitivity = 0,
+		kb_options = "caps:hyper",
+		-- -1.0 - 1.0, 0 means no modification.
+		touchpad = {
+			natural_scroll = true,
+		},
+	},
 })
 
 -- Example per-device config
@@ -222,8 +217,8 @@ hl.config({
 -- See https://wiki.hypr.land/Configuring/Keywords/#per-device-input-configs for more
 
 hl.device({
-    name = "epic-mouse-v1",
-    sensitivity = -0.5,
+	name = "epic-mouse-v1",
+	sensitivity = -0.5,
 })
 
 --##################
@@ -255,7 +250,7 @@ hl.bind(mainMod .. " + " .. "C", hl.dsp.window.close())
 
 hl.bind(mainMod .. " + " .. "M", hl.dsp.exit())
 
-hl.bind(mainMod .. " + " .. "E", hl.dsp.exec_cmd("dolphin"))
+hl.bind(mainMod .. " + " .. "E", hl.dsp.exec_cmd("kitty --class floating -e yazi"))
 
 hl.bind(mainMod .. " + " .. "V", hl.dsp.window.float())
 
@@ -368,46 +363,53 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true 
 -- Example windowrules that are useful
 
 hl.window_rule({
-    name  = "suppress-maximize-events",
-    match = {
-        class = ".*",
-    },
-    suppress_event = "maximize",
+	name = "suppress-maximize-events",
+	match = {
+		class = ".*",
+	},
+	suppress_event = "maximize",
 })
 
 hl.window_rule({
-    name  = "fix-xwayland-drags",
-    match = {
-        class = "^$",
-        title = "^$",
-        xwayland = true,
-        float = true,
-        fullscreen = false,
-        pin = false,
-    },
-    no_focus = true,
+	name = "fix-xwayland-drags",
+	match = {
+		class = "^$",
+		title = "^$",
+		xwayland = true,
+		float = true,
+		fullscreen = false,
+		pin = false,
+	},
+	no_focus = true,
+})
+
+hl.window_rule({
+  match = { class = "^(floating)$" },
+  float = true,
+  size = { "monitor_w*0.5", "monitor_h*0.5" },
 })
 
 -- Hyprland-run windowrule
 
 hl.window_rule({
-    name  = "move-hyprland-run",
-    match = {
-        class = "hyprland-run",
-    },
-    move = { 20, "monitor_h-120" },
-    float = true,
+	name = "move-hyprland-run",
+	match = {
+		class = "hyprland-run",
+	},
+	move = { 20, "monitor_h-120" },
+	float = true,
 })
 
 hl.layer_rule({ match = { namespace = "inaba-desktop-widget" }, blur = true })
 
 -- Autostart
 hl.on("hyprland.start", function()
-    hl.exec_cmd("kitty")
-    hl.exec_cmd("/home/prohaker/.cargo/bin/amane run")
-    hl.exec_cmd("fcitx5 -d")
-    hl.exec_cmd("sleep 1 && mpvpaper -o 'loop no-audio input-ipc-server=/tmp/mpvsocket' ALL ~/Videos/Wallpapers/lagtrain.mp4")
-    hl.exec_cmd("mpvpaper-stop --socket-path /tmp/mpvsocket --fork")
-    hl.exec_cmd("safeeyes")
-
+	hl.exec_cmd("kitty")
+	hl.exec_cmd("/home/prohaker/.cargo/bin/amane run")
+	hl.exec_cmd("fcitx5 -d")
+	hl.exec_cmd(
+		"sleep 1 && mpvpaper -o 'loop no-audio input-ipc-server=/tmp/mpvsocket' ALL ~/Videos/Wallpapers/lagtrain.mp4"
+	)
+	hl.exec_cmd("mpvpaper-stop --socket-path /tmp/mpvsocket --fork")
+	hl.exec_cmd("safeeyes")
 end)
