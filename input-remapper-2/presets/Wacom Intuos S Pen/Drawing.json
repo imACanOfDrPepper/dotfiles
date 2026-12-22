@@ -1,0 +1,50 @@
+[
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 273,
+                "origin_hash": "2596651cf2ac2c99d922b7da33ace76d"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Control_L + Shift_L + Z",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 272,
+                "origin_hash": "2596651cf2ac2c99d922b7da33ace76d"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Control_L + Z",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 278,
+                "origin_hash": "2596651cf2ac2c99d922b7da33ace76d"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "space",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 277,
+                "origin_hash": "2596651cf2ac2c99d922b7da33ace76d"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "i",
+        "mapping_type": "key_macro"
+    }
+]
